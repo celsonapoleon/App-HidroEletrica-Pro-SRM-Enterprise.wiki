@@ -84,8 +84,8 @@ npx expo start
 
 ---
 
-🚀 Guia de Publicação: Distribuição Multiplataforma via GitHub
-1. Preparação dos Artefatos (Arquivos)
+# 🚀 Guia de Publicação: Distribuição Multiplataforma via GitHub
+1. **Preparação dos Artefatos (Arquivos)**
 Antes de ir ao GitHub, você deve gerar os arquivos finais. O seu repositório deve conter os binários prontos para uso:
 
 Para Android: O arquivo hidroeletrica-pro-v1.apk (gerado via EAS Build ou Android Studio).
@@ -94,7 +94,7 @@ Para Windows: O arquivo hidroeletrica-pro-setup.exe (gerado via comando npm run 
 
 Para Web (Opcional): A URL do GitHub Pages onde o sistema está hospedado.
 
-2. Criando a "Release" no GitHub (Passo a Passo)
+2. **Criando a "Release" no GitHub (Passo a Passo)**
 Acesse seu repositório no GitHub pelo navegador.
 
 No menu lateral direito, clique em "Releases" e depois em "Create a new release".
@@ -109,14 +109,14 @@ Description: Utilize um resumo executivo:
 
 Assets (O Pulo do Gato): Arraste e solte o seu .apk e o seu .exe para a área de upload.
 
-3. Como Obter e Compartilhar o Link Direto
+3. **Como Obter e Compartilhar o Link Direto**
 Assim que você clicar em "Publish release", o GitHub gerará links permanentes. O formato padrão que você deve compartilhar com seus usuários é:
 
 Link de Download Android: https://github.com/celsonapoleon/App-HidroEletrica-Pro-SRM-Enterprise/releases/download/v1.0.0/hidroeletrica-pro-v1.apk
 
 Link de Download Windows: https://github.com/celsonapoleon/App-HidroEletrica-Pro-SRM-Enterprise/download/v1.0.0/hidroeletrica-pro-setup.exe
 
-🛡️ Guia de Instalação para o Usuário (Importante)
+## 🛡️ Guia de Instalação para o Usuário (Importante)
 Como o app é distribuído fora da Play Store (Sideloading), é essencial incluir este pequeno manual no seu repositório ou na mensagem de envio, para evitar que os usuários pensem que há um erro:
 
 No Android:
