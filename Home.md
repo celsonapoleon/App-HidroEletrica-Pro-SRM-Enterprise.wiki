@@ -81,6 +81,9 @@ Crie um projeto no Firebase Console e adicione suas credenciais no arquivo `src/
 npx expo start
 
 ```
+
+---
+
 🚀 Guia de Publicação: Distribuição Multiplataforma via GitHub
 1. Preparação dos Artefatos (Arquivos)
 Antes de ir ao GitHub, você deve gerar os arquivos finais. O seu repositório deve conter os binários prontos para uso:
