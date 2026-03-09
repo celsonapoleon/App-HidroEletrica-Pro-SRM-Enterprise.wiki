@@ -84,39 +84,33 @@ npx expo start
 
 ---
 
-# 🚀 Guia de Publicação: Distribuição Multiplataforma via GitHub
+# 🚀 Guia de Publicação: Distribuição Multiplataforma
 1. **Preparação dos Artefatos (Arquivos)**
-Antes de ir ao GitHub, você deve gerar os arquivos finais. O seu repositório deve conter os binários prontos para uso:
 
-Para Android: O arquivo hidroeletrica-pro-v1.apk (gerado via EAS Build ou Android Studio).
+Para Android: O arquivo hidroeletrica-pro-v1.apk.
 
-Para Windows: O arquivo hidroeletrica-pro-setup.exe (gerado via comando npm run desktop:build que configuramos no Electron).
+Para Windows: O arquivo hidroeletrica-pro-setup.exe.
 
-Para Web (Opcional): A URL do GitHub Pages onde o sistema está hospedado.
 
-2. **Criando a "Release" no GitHub (Passo a Passo)**
-Acesse seu repositório no GitHub pelo navegador.
-
-No menu lateral direito, clique em "Releases" e depois em "Create a new release".
-
-Tag version: Digite v1.0.0 (Siga o padrão de versionamento semântico).
+2. **Release**
 
 Release Title: HidroElétrica Pro — v1.0.0 (Enterprise GA).
 
-Description: Utilize um resumo executivo:
+Description:
 
 "Lançamento da versão estável do SRM HidroElétrica Pro. Inclui módulos de Strategic Sourcing, Portal do KAM e Auditoria de Compliance. Suporte completo para Android e Windows."
 
-Assets (O Pulo do Gato): Arraste e solte o seu .apk e o seu .exe para a área de upload.
+Assets: Arraste e solte o seu .apk e o seu .exe para a área de upload.
 
 3. **Como Obter e Compartilhar o Link Direto**
-Assim que você clicar em "Publish release", o GitHub gerará links permanentes. O formato padrão que você deve compartilhar com seus usuários é:
+Assim que você clicar em "Publish release", o GitHub gerará links permanentes:
 
 Link de Download Android: https://github.com/celsonapoleon/App-HidroEletrica-Pro-SRM-Enterprise/releases/download/v1.0.0/hidroeletrica-pro-v1.apk
 
 Link de Download Windows: https://github.com/celsonapoleon/App-HidroEletrica-Pro-SRM-Enterprise/download/v1.0.0/hidroeletrica-pro-setup.exe
 
 ## 🛡️ Guia de Instalação para o Usuário (Importante)
+
 Como o app é distribuído fora da Play Store (Sideloading), é essencial incluir este pequeno manual no seu repositório ou na mensagem de envio, para evitar que os usuários pensem que há um erro:
 
 No Android:
