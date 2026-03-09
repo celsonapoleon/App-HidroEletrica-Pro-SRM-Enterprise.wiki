@@ -81,7 +81,56 @@ Crie um projeto no Firebase Console e adicione suas credenciais no arquivo `src/
 npx expo start
 
 ```
+🚀 Guia de Publicação: Distribuição Multiplataforma via GitHub
+1. Preparação dos Artefatos (Arquivos)
+Antes de ir ao GitHub, você deve gerar os arquivos finais. O seu repositório deve conter os binários prontos para uso:
 
+Para Android: O arquivo hidroeletrica-pro-v1.apk (gerado via EAS Build ou Android Studio).
+
+Para Windows: O arquivo hidroeletrica-pro-setup.exe (gerado via comando npm run desktop:build que configuramos no Electron).
+
+Para Web (Opcional): A URL do GitHub Pages onde o sistema está hospedado.
+
+2. Criando a "Release" no GitHub (Passo a Passo)
+Acesse seu repositório no GitHub pelo navegador.
+
+No menu lateral direito, clique em "Releases" e depois em "Create a new release".
+
+Tag version: Digite v1.0.0 (Siga o padrão de versionamento semântico).
+
+Release Title: HidroElétrica Pro — v1.0.0 (Enterprise GA).
+
+Description: Utilize um resumo executivo:
+
+"Lançamento da versão estável do SRM HidroElétrica Pro. Inclui módulos de Strategic Sourcing, Portal do KAM e Auditoria de Compliance. Suporte completo para Android e Windows."
+
+Assets (O Pulo do Gato): Arraste e solte o seu .apk e o seu .exe para a área de upload.
+
+3. Como Obter e Compartilhar o Link Direto
+Assim que você clicar em "Publish release", o GitHub gerará links permanentes. O formato padrão que você deve compartilhar com seus usuários é:
+
+Link de Download Android: https://github.com/celsonapoleon/App-HidroEletrica-Pro-SRM-Enterprise/releases/download/v1.0.0/hidroeletrica-pro-v1.apk
+
+Link de Download Windows: https://github.com/celsonapoleon/App-HidroEletrica-Pro-SRM-Enterprise/download/v1.0.0/hidroeletrica-pro-setup.exe
+
+🛡️ Guia de Instalação para o Usuário (Importante)
+Como o app é distribuído fora da Play Store (Sideloading), é essencial incluir este pequeno manual no seu repositório ou na mensagem de envio, para evitar que os usuários pensem que há um erro:
+
+No Android:
+Clique no link de download do .apk.
+
+Se o sistema alertar sobre "Fontes Desconhecidas", vá em Configurações > Segurança e autorize a instalação pelo navegador/gerenciador de arquivos.
+
+Abra o arquivo e clique em Instalar.
+
+No Windows:
+Execute o arquivo .exe.
+
+O Microsoft Defender SmartScreen pode exibir um aviso por ser um software novo.
+
+Clique em "Mais informações" e depois em "Executar assim mesmo".
+
+---
 
 
 ---
