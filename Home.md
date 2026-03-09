@@ -1,0 +1,99 @@
+
+# HidroElétrica Pro — SRM Enterprise ⚡🏗️
+
+O **HidroElétrica Pro** é uma solução de **Supplier Relationship Management (SRM)** de alta performance, projetada para gerenciar cadeias de suprimentos complexas nos setores de infraestrutura, hidráulica e elétrica. O foco central é a mitigação de riscos, governança de compliance e otimização de *savings* através de uma arquitetura de dados em tempo real.
+
+## 🎯 Proposta de Valor Estratégica
+
+Diferente de sistemas legados, o HidroElétrica Pro foca na **experiência imersiva de mercado**, eliminando a burocracia acadêmica e entregando uma interface *Data-Driven* que simula o dia a dia das grandes corporações globais.
+
+* **Visibilidade 360º:** Gestão centralizada de fornecedores e RFQs.
+* **Compliance Rigoroso:** Automação da verificação de documentos e homologação.
+* **Decisão Baseada em Dados:** Dashboards analíticos com KPIs de performance (IDF) e economia gerada.
+
+---
+
+## 🛠️ Stack Tecnológica (Enterprise Grade)
+
+| Camada | Tecnologia | Propósito |
+| --- | --- | --- |
+| **Frontend** | React / React Native | Interface responsiva e multiplataforma. |
+| **Styling** | Tailwind CSS / NativeWind | Design System corporativo e escalável. |
+| **Backend** | Firebase (BaaS) | Autenticação, Banco de Dados NoSQL e Storage. |
+| **Analytics** | Recharts / Lucide | Visualização de dados de alta densidade. |
+| **Build** | Expo / EAS | Compilação nativa para Android. |
+
+---
+
+## 📂 Arquitetura do Sistema
+
+A estrutura de pastas segue o padrão de **Clean Architecture**, facilitando a manutenção e a auditoria do código:
+
+```text
+src/
+├── components/     # Componentes reutilizáveis (Cards, Tables, Badges)
+├── context/        # Gerenciamento de Estado Global e Auth RBAC
+├── hooks/          # Lógica de negócio e conexões customizadas
+├── screens/        # Dashboards de Sourcing e Portais de KAMs
+├── services/       # Integração direta com Firebase API
+└── utils/          # Formatadores de moeda, datas e validação de CNPJ
+
+```
+
+---
+
+## 📊 Governança e Funcionalidades
+
+### 1. Módulo de Strategic Sourcing
+
+Gerenciamento completo do ciclo de compras, desde a abertura da **RFQ (Request for Quotation)** até a adjudicação da proposta vencedora baseada em critérios técnicos e financeiros.
+
+### 2. Portal do KAM (Key Account Manager)
+
+Interface dedicada ao fornecedor para submissão de lances, monitoramento de concorrência e upload de certidões de conformidade técnica e fiscal.
+
+### 3. Engine de Auditoria (Scorecards)
+
+Cálculo automatizado do **IDF (Índice de Desempenho do Fornecedor)**, processando dados de pontualidade, qualidade e conformidade pós-entrega.
+
+---
+
+## 🚀 Como Executar o Projeto
+
+1. **Clone o repositório:**
+```bash
+git clone https://github.com/celsonapoleon/App-HidroEletrica-Pro-SRM-Enterprise.git
+
+```
+
+
+2. **Instale as dependências:**
+```bash
+npm install
+
+```
+
+
+3. **Configure o Firebase:**
+Crie um projeto no Firebase Console e adicione suas credenciais no arquivo `src/services/firebaseConfig.ts`.
+4. **Inicie a aplicação:**
+```bash
+npx expo start
+
+```
+
+
+
+---
+
+## 🛡️ Segurança e Compliance (RBAC)
+
+O sistema utiliza **Role-Based Access Control**, garantindo que Stakeholders de Sourcing nunca tenham acesso a dados sensíveis de outros fornecedores, mantendo a ética concorrencial exigida em processos de auditoria externa.
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. O uso de sua arquitetura é recomendado para fins de demonstração técnica de competência em desenvolvimento Full Stack e Supply Chain Management.
+
+---
